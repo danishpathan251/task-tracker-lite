@@ -11,7 +11,7 @@ export class AdminController {
   constructor(private service: TasksService) {}
 
   @Get()
-  findAll(@Query() query) {
+  findAll() {
     return this.service.findAll();
   }
 }
